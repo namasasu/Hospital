@@ -18,14 +18,14 @@ This pipeline implements an end-to-end healthcare analytics platform that proces
 
 ## Key Features
 
-* **🏥 Healthcare Data Integration**: Comprehensive patient, encounter, procedure, payer, and organization data
-* **📊 Medallion Architecture**: Bronze → Silver → Gold → ML data quality progression
-* **⚡ Real-time Streaming**: Streaming tables for continuous data ingestion and processing
-* **🤖 ML-Powered Predictions**: 30-day readmission risk scoring with risk tier classification
-* **✅ Data Quality**: Built-in validation, standardization, and quality checks at every layer
-* **🔒 HIPAA Compliance**: Full governance framework with PHI protection and audit logging
-* **📈 Advanced Analytics**: Pre-built analytics for cost, utilization, patient journey, and trends
-* **🔐 Unity Catalog Governance**: Fine-grained access control, lineage tracking, and audit logs
+* ** Healthcare Data Integration**: Comprehensive patient, encounter, procedure, payer, and organization data
+* ** Medallion Architecture**: Bronze → Silver → Gold → ML data quality progression
+* ** Real-time Streaming**: Streaming tables for continuous data ingestion and processing
+* ** ML-Powered Predictions**: 30-day readmission risk scoring with risk tier classification
+* ** Data Quality**: Built-in validation, standardization, and quality checks at every layer
+* ** HIPAA Compliance**: Full governance framework with PHI protection and audit logging
+* ** Advanced Analytics**: Pre-built analytics for cost, utilization, patient journey, and trends
+* ** Unity Catalog Governance**: Fine-grained access control, lineage tracking, and audit logs
 
 ## Architecture
 
@@ -117,12 +117,12 @@ CSV Files (Hospital System)
 ## Data Governance
 
 ### HIPAA Compliance
-* ✅ PHI protection with encryption at rest and in transit
-* ✅ Role-based access control (RBAC) via Unity Catalog
-* ✅ Complete audit logging of all data access
-* ✅ Data de-identification capabilities
-* ✅ Column-level and row-level security
-* ✅ Business Associate Agreements (BAA) in place
+* PHI protection with encryption at rest and in transit
+* Role-based access control (RBAC) via Unity Catalog
+* Complete audit logging of all data access
+* Data de-identification capabilities
+* Column-level and row-level security
+* Business Associate Agreements (BAA) in place
 
 ### Access Control Roles
 * **Data Engineers**: Full access to bronze/silver layers
@@ -243,7 +243,7 @@ The pipeline includes a 30-day readmission risk prediction model that:
 
 ## Documentation
 
-📚 **[Complete Pipeline Documentation](Hospital%20Pipeline%20Documentation.ipynb)** - Comprehensive documentation including:
+ **[Complete Pipeline Documentation](Hospital%20Pipeline%20Documentation.ipynb)** - Comprehensive documentation including:
 * Detailed dataset catalog with schemas
 * Complete data lineage diagrams
 * Data quality framework
@@ -354,4 +354,4 @@ Proprietary - Internal Use Only. Contains Protected Health Information (PHI).
 
 **Last Updated**: June 17, 2026  
 **Pipeline Version**: 1.0  
-**Status**: ✅ Active and Healthy
+**Status**: Active and Healthy

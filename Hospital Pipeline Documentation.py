@@ -1150,28 +1150,28 @@ print(f"Average days between encounters: {frequent_readmissions.agg(F.avg('avg_d
 # MAGIC ### Regular Maintenance Tasks
 # MAGIC
 # MAGIC #### Daily
-# MAGIC * ✅ Verify pipeline completed successfully
-# MAGIC * ✅ Check data freshness of gold/ML tables
-# MAGIC * ✅ Review any validation failures
-# MAGIC * ✅ Monitor high-risk patient counts (should be stable)
+# MAGIC * Verify pipeline completed successfully
+# MAGIC * Check data freshness of gold/ML tables
+# MAGIC * Review any validation failures
+# MAGIC * Monitor high-risk patient counts (should be stable)
 # MAGIC
 # MAGIC #### Weekly
-# MAGIC * 🔍 Review pipeline execution trends
-# MAGIC * 🔍 Analyze data quality metrics
-# MAGIC * 🔍 Check for anomalies in key business metrics
-# MAGIC * 🔍 Validate ML model predictions against outcomes
+# MAGIC * Review pipeline execution trends
+# MAGIC * Analyze data quality metrics
+# MAGIC * Check for anomalies in key business metrics
+# MAGIC * Validate ML model predictions against outcomes
 # MAGIC
 # MAGIC #### Monthly
-# MAGIC * 📊 Performance optimization review
-# MAGIC * 📊 Storage and cost analysis
-# MAGIC * 📊 Update documentation for any pipeline changes
-# MAGIC * 📊 Review and update data retention policies
+# MAGIC * Performance optimization review
+# MAGIC * Storage and cost analysis
+# MAGIC * Update documentation for any pipeline changes
+# MAGIC * Review and update data retention policies
 # MAGIC
 # MAGIC #### Quarterly
-# MAGIC * 🔄 ML model retraining and validation
-# MAGIC * 🔄 Comprehensive data quality audit
-# MAGIC * 🔄 Schema evolution assessment
-# MAGIC * 🔄 Disaster recovery testing
+# MAGIC * ML model retraining and validation
+# MAGIC * Comprehensive data quality audit
+# MAGIC * Schema evolution assessment
+# MAGIC * Disaster recovery testing
 # MAGIC
 # MAGIC ### Troubleshooting Common Issues
 # MAGIC
@@ -1329,4 +1329,4 @@ print(f"Average days between encounters: {frequent_readmissions.agg(F.avg('avg_d
 # MAGIC ---
 # MAGIC
 # MAGIC **Last Updated**: June 17, 2026  
-# MAGIC **Pipeline Status**: ✅ Active and Healthy
+# MAGIC **Pipeline Status**: Active and Healthy

@@ -44,7 +44,7 @@ from mlflow.models.signature import infer_signature
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-print("✓ All libraries imported successfully")
+print(" All libraries imported successfully")
 print(f"MLflow tracking URI: {mlflow.get_tracking_uri()}")
 
 
@@ -168,12 +168,12 @@ print(f"Target variable: has_readmission")
 # Check for missing values
 missing_counts = X.isnull().sum()
 if missing_counts.sum() > 0:
-    print("\n⚠ Missing values detected:")
+    print("\n Missing values detected:")
     print(missing_counts[missing_counts > 0])
     print("\nFilling missing values with 0...")
     X = X.fillna(0)
 else:
-    print("\n✓ No missing values detected")
+    print("\n No missing values detected")
 
 # Split data (80/20 train/test split, stratified by target)
 X_train, X_test, y_train, y_test = train_test_split(
@@ -217,7 +217,7 @@ with mlflow.start_run(run_name="RandomForest_Readmission_v1") as run:
     )
     
     model.fit(X_train, y_train)
-    print("✓ Model training complete")
+    print(" Model training complete")
     
     # Make predictions
     print("\nGenerating predictions...")
@@ -273,7 +273,7 @@ with mlflow.start_run(run_name="RandomForest_Readmission_v1") as run:
         signature=signature,
         registered_model_name="hospital_readmission_risk"
     )
-    print("✓ Model logged and registered to MLflow Model Registry")
+    print(" Model logged and registered to MLflow Model Registry")
     
     # Save run ID for later reference
     run_id = run.info.run_id
@@ -342,13 +342,13 @@ ax4.grid(alpha=0.3)
 
 plt.tight_layout()
 plt.savefig('/tmp/model_evaluation.png', dpi=300, bbox_inches='tight')
-print("✓ Visualizations saved to /tmp/model_evaluation.png")
+print(" Visualizations saved to /tmp/model_evaluation.png")
 plt.show()
 
 # Log visualization to MLflow
 with mlflow.start_run(run_id=run_id):
     mlflow.log_artifact('/tmp/model_evaluation.png')
-    print("✓ Visualizations logged to MLflow")
+    print(" Visualizations logged to MLflow")
 
 # Feature Importance Table
 print("\n" + "="*60)
@@ -453,5 +453,5 @@ NEXT STEPS:
 """)
 
 print("\n" + "="*80)
-print("MODEL TRAINING COMPLETE ✓")
+print("MODEL TRAINING COMPLETE ")
 print("="*80)

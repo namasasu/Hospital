@@ -501,12 +501,12 @@ All pipeline datasets are registered in Unity Catalog (`hospital_management.tate
 
 ### HIPAA Compliance
 
-* ✅ PHI protection with encryption at rest and in transit
-* ✅ Role-based access control (RBAC) via Unity Catalog
-* ✅ Complete audit logging of all data access
-* ✅ Data de-identification capabilities
-* ✅ Column-level and row-level security
-* ✅ Business Associate Agreements (BAA) in place
+* PHI protection with encryption at rest and in transit
+* Role-based access control (RBAC) via Unity Catalog
+* Complete audit logging of all data access
+* Data de-identification capabilities
+* Column-level and row-level security
+* Business Associate Agreements (BAA) in place
 
 ### Access Control Roles
 
@@ -686,28 +686,28 @@ The pipeline can be triggered in several ways:
 ### Regular Maintenance Tasks
 
 #### Daily
-* ✅ Verify pipeline completed successfully
-* ✅ Check data freshness of gold/ML tables
-* ✅ Review any validation failures
-* ✅ Monitor high-risk patient counts (should be stable)
+* Verify pipeline completed successfully
+* Check data freshness of gold/ML tables
+* Review any validation failures
+* Monitor high-risk patient counts (should be stable)
 
 #### Weekly
-* 🔍 Review pipeline execution trends
-* 🔍 Analyze data quality metrics
-* 🔍 Check for anomalies in key business metrics
-* 🔍 Validate ML model predictions against outcomes
+* Review pipeline execution trends
+* Analyze data quality metrics
+* Check for anomalies in key business metrics
+* Validate ML model predictions against outcomes
 
 #### Monthly
-* 📊 Performance optimization review
-* 📊 Storage and cost analysis
-* 📊 Update documentation for any pipeline changes
-* 📊 Review and update data retention policies
+* Performance optimization review
+* Storage and cost analysis
+* Update documentation for any pipeline changes
+* Review and update data retention policies
 
 #### Quarterly
-* 🔄 ML model retraining and validation
-* 🔄 Comprehensive data quality audit
-* 🔄 Schema evolution assessment
-* 🔄 Disaster recovery testing
+* ML model retraining and validation
+* Comprehensive data quality audit
+* Schema evolution assessment
+* Disaster recovery testing
 
 ### Troubleshooting Common Issues
 
@@ -865,4 +865,4 @@ When source data schema changes:
 ---
 
 **Last Updated**: December 21, 2026  
-**Pipeline Status**: ✅ Operational — all 20 datasets materialized and verified (see Current Status above)
+**Pipeline Status**: Operational — all 20 datasets materialized and verified (see Current Status above)

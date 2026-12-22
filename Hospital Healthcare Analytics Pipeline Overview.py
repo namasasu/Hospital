@@ -23,14 +23,14 @@
 # MAGIC
 # MAGIC ## Key Features
 # MAGIC
-# MAGIC * **🏥 Healthcare Data Integration**: Comprehensive patient, encounter, procedure, payer, and organization data
-# MAGIC * **📊 Medallion Architecture**: Bronze → Silver → Gold → ML data quality progression
-# MAGIC * **⚡ Real-time Streaming**: Streaming tables for continuous data ingestion and processing
-# MAGIC * **🤖 ML-Powered Predictions**: 30-day readmission risk scoring with risk tier classification
-# MAGIC * **✅ Data Quality**: Built-in validation, standardization, and quality checks at every layer
-# MAGIC * **🔒 HIPAA Compliance**: Full governance framework with PHI protection and audit logging
-# MAGIC * **📈 Advanced Analytics**: Pre-built analytics for cost, utilization, patient journey, and trends
-# MAGIC * **🔐 Unity Catalog Governance**: Fine-grained access control, lineage tracking, and audit logs
+# MAGIC * ** Healthcare Data Integration**: Comprehensive patient, encounter, procedure, payer, and organization data
+# MAGIC * ** Medallion Architecture**: Bronze → Silver → Gold → ML data quality progression
+# MAGIC * ** Real-time Streaming**: Streaming tables for continuous data ingestion and processing
+# MAGIC * ** ML-Powered Predictions**: 30-day readmission risk scoring with risk tier classification
+# MAGIC * ** Data Quality**: Built-in validation, standardization, and quality checks at every layer
+# MAGIC * ** HIPAA Compliance**: Full governance framework with PHI protection and audit logging
+# MAGIC * ** Advanced Analytics**: Pre-built analytics for cost, utilization, patient journey, and trends
+# MAGIC * ** Unity Catalog Governance**: Fine-grained access control, lineage tracking, and audit logs
 # MAGIC
 # MAGIC ---
 # MAGIC
@@ -130,12 +130,12 @@
 # MAGIC ## Data Governance
 # MAGIC
 # MAGIC ### HIPAA Compliance
-# MAGIC * ✅ PHI protection with encryption at rest and in transit
-# MAGIC * ✅ Role-based access control (RBAC) via Unity Catalog
-# MAGIC * ✅ Complete audit logging of all data access
-# MAGIC * ✅ Data de-identification capabilities
-# MAGIC * ✅ Column-level and row-level security
-# MAGIC * ✅ Business Associate Agreements (BAA) in place
+# MAGIC * PHI protection with encryption at rest and in transit
+# MAGIC * Role-based access control (RBAC) via Unity Catalog
+# MAGIC * Complete audit logging of all data access
+# MAGIC * Data de-identification capabilities
+# MAGIC * Column-level and row-level security
+# MAGIC * Business Associate Agreements (BAA) in place
 # MAGIC
 # MAGIC ### Access Control Roles
 # MAGIC * **Data Engineers**: Full access to bronze/silver layers
@@ -264,7 +264,7 @@
 # MAGIC
 # MAGIC ## Documentation
 # MAGIC
-# MAGIC 📚 **[Complete Pipeline Documentation](Hospital%20Pipeline%20Documentation.ipynb)** - Comprehensive documentation including:
+# MAGIC **[Complete Pipeline Documentation](Hospital%20Pipeline%20Documentation.ipynb)** - Comprehensive documentation including:
 # MAGIC * Detailed dataset catalog with schemas
 # MAGIC * Complete data lineage diagrams
 # MAGIC * Data quality framework
@@ -391,4 +391,4 @@
 # MAGIC
 # MAGIC **Last Updated**: June 17, 2026  
 # MAGIC **Pipeline Version**: 1.0  
-# MAGIC **Status**: ✅ Active and Healthy
+# MAGIC **Status**: Active and Healthy
