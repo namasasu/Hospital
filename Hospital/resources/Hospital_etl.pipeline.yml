@@ -1,0 +1,20 @@
+# The main pipeline for Hospital
+
+resources:
+  pipelines:
+    Hospital_etl:
+      name: Hospital_etl
+      catalog: ${var.catalog}
+      schema: ${var.schema}
+      serverless: true
+      root_path: "../src/Hospital_etl"
+
+      libraries:
+        - glob:
+            include: ../src/Hospital_etl/transformations/**
+
+      environment:
+        dependencies:
+          # We include every dependency defined by pyproject.toml by defining an editable environment
+          # that points to the folder where pyproject.toml is deployed.
+          - --editable ${workspace.file_path}
